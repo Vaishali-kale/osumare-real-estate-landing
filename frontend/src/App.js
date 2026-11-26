@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import './App.css';
 
+const API_URL = 'https://osumare-task-api.onrender.com/tasks';
+
 function App() {
   const [formData, setFormData] = useState({ fullName: '', email: '', phone: '', message: '' });
   const [formStatus, setFormStatus] = useState('');
@@ -38,7 +40,7 @@ function App() {
       </header>
 
       <main>
-        {/* Responsive Hero Segment */}
+       
         <section id="about" className="hero-viewport">
           <div className="hero-content">
             <h1>Empowered by Data, <br/><span className="highlight-text">Designed for Clarity</span></h1>
@@ -47,7 +49,7 @@ function App() {
           </div>
         </section>
 
-        {/* Capabilities Grid Layout Section */}
+        
         <section id="services" className="services-viewport">
           <div className="section-title-wrap">
             <h2>Our Core Capabilities</h2>
